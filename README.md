@@ -20,8 +20,6 @@ Criar uma solução para organizar informações de veículos, manutenções e q
 ## Integrantes
 - Claudia Maria
 - Christian Ferreira
-- Murilo Roberto
-- Ciro Marques
 
 ## Período
 Projeto Integrador – 2026
